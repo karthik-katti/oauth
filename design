@@ -1,0 +1,23 @@
+
+
+
+Chatgpt--> .welknown(auth_url(UI), Token endpoint , resgistration)
+
+Chatgpt-> registration( clientid)
+
+
+
+
+
+Chatgpt-> authrorization URL(UI) user id & pass -> /login api( authorization code , redirect to chatgpt =302)
+
+Chatgpt -> token ( access token, refresh).
+
+
+
+chatgpt(tool call) -> mcp (validate access token) return mcp response
+
+
+
+
+

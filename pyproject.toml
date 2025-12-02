@@ -1,0 +1,15 @@
+name = "fast-app-mcp"
+version = "0.1.0"
+description = "Fast App for ChatGPT using FastMCP and Apps SDK"
+authors = [{ name = "Sreedevi" }]
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",   # prefer standalone
+    "httpx>=0.27.0",
+    "uvicorn>=0.30.0",  # for ASGI server
+    "starlette>=0.37.0"  # for CORS middleware
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
